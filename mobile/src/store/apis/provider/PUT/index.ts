@@ -1,0 +1,1 @@
+export {editProviderHandler} from './PUT'

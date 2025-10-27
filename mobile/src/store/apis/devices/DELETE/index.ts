@@ -1,0 +1,1 @@
+export {deleteFCMDevice} from './DELETE'

@@ -1,0 +1,1 @@
+export {getCategoriesCharacters} from './GET.ts'
